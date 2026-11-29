@@ -1,4 +1,5 @@
 # ACE: Enterprise AI Capability & Entitlement Framework
+Owner: Jecko
 
 Decision-support framework for rolling out AI tools in a bank. It matches **what a tool can do** (harness capability H0–H5) with **who uses it** (persona), **for what** (task) and **with how much authority** (A1–A4), under explicit governance.
 
