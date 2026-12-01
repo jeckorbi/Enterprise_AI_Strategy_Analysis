@@ -2,7 +2,7 @@
 
 **Version:** 0.1 · 25 November 2026 · Working strategy / not approved policy  
 **Audience:** Group retail banking AI strategy, CIO/CTO, business leadership, enterprise architecture, information security, risk and compliance, AI enablement, procurement  
-**Companion:** `ACE_Enterprise_AI_Dashboard.html` (standalone, offline prototype)  
+**Companion:** `index.html` (standalone, offline prototype)  
 **Purpose:** Full context handoff to GitHub Copilot Chat / agent mode or another coding harness. This document is the strategy baseline, not a request to access real bank systems or data.
 
 ## 0. Instructions for the next AI harness
@@ -279,7 +279,7 @@ The HTML is self-contained and runs without server, build tool, CDN, external sc
 
 ### 11.2 Ready-to-use continuation prompt
 
-> Read this Markdown and `ACE_Enterprise_AI_Dashboard.html` in full. Treat them as v0.1 of a banking enterprise AI strategy and prototype, not approved policy. Start by reviewing the framework for gaps and inconsistencies. Propose improvements to task-level harness classification, persona eligibility, execution authority and benchmark rigor, preserving the distinction between proposed ratings and observed evidence. Then identify the smallest useful next implementation step and its acceptance tests. Do not change the source references, deploy or connect to bank systems without approval. Use synthetic data only. Explain any assumptions or policy changes explicitly.
+> Read this Markdown and `index.html` in full. Treat them as v0.1 of a banking enterprise AI strategy and prototype, not approved policy. Start by reviewing the framework for gaps and inconsistencies. Propose improvements to task-level harness classification, persona eligibility, execution authority and benchmark rigor, preserving the distinction between proposed ratings and observed evidence. Then identify the smallest useful next implementation step and its acceptance tests. Do not change the source references, deploy or connect to bank systems without approval. Use synthetic data only. Explain any assumptions or policy changes explicitly.
 
 ## 12. Open decisions / limitations
 
